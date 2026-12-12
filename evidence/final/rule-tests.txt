@@ -1,0 +1,89 @@
+i  emulators: Starting emulators: firestore
+i  emulators: Detected demo project ID "demo-stepquest", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
+i  firestore: Firestore Emulator logging to firestore-debug.log
+✔  firestore: Firestore Emulator was started in standard edition.
+✔  firestore: Firestore Emulator UI websocket is running on 9150.
+i  Running script: node --test test/firestore_rules.test.mjs
+✔ Owner creates, reads and edits a character (1819.199459ms)
+[2026-12-12T02:17:46.690Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db17 error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:46.754Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db18 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+✔ Other accounts cannot read or edit a character (182.778833ms)
+[2026-12-12T02:17:46.828Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db1a error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'create' @ L29, false for 'create' @ L70, false for 'update' @ L34, false for 'update' @ L70
+✔ Signed-out clients cannot read or write (73.122083ms)
+[2026-12-12T02:17:46.875Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db1b error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:46.900Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db1c error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:46.921Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db1d error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:46.941Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db1e error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:46.980Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db1f error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:47.000Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db20 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:47.023Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db21 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:47.049Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db22 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:47.072Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db23 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:47.094Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db24 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:47.109Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db25 error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'delete' @ L37, false for 'delete' @ L70
+✔ Players cannot create stronger characters or change saved rewards (280.701125ms)
+[2026-12-12T02:17:47.154Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db26 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:47.171Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db27 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:47.187Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db28 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:47.209Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db29 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:47.226Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db2a error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:47.241Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db2b error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+[2026-12-12T02:17:47.257Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db2c error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L29:24 for 'create' @ L29, false for 'create' @ L70, evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'create' @ L29, false for 'create' @ L70
+✔ Rules reject invalid names and avatars even without the form (164.25525ms)
+[2026-12-12T02:17:47.313Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db2e error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L21:24 for 'create' @ L21, false for 'create' @ L70, false for 'update' @ L25, false for 'update' @ L70, false for 'create' @ L21, false for 'create' @ L70
+[2026-12-12T02:17:47.349Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db2f error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'update' @ L25, false for 'update' @ L70
+✔ Player role is private and cannot be upgraded by the app (104.569208ms)
+[2026-12-12T02:17:47.413Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db32 error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'create' @ L70, false for 'update' @ L70
+✔ Unknown collections stay closed (35.025625ms)
+[2026-12-12T02:17:47.459Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db33 error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'update' @ L52, false for 'update' @ L70
+[2026-12-12T02:17:47.507Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db35 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L45:24 for 'create' @ L45, false for 'create' @ L70, false for 'update' @ L52, false for 'update' @ L70, false for 'create' @ L45, false for 'create' @ L70
+✔ Requests are owner-only, pending, and immutable (93.828792ms)
+[2026-12-12T02:17:47.541Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db36 error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'create' @ L41, false for 'create' @ L70, false for 'update' @ L41, false for 'update' @ L70
+[2026-12-12T02:17:47.568Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db37 error. Code: 7 Message: 7 PERMISSION_DENIED:
+false for 'create' @ L62, false for 'create' @ L70, false for 'update' @ L62, false for 'update' @ L70
+✔ Daily totals and guild contributions cannot be written by clients (60.8345ms)
+[2026-12-12T02:17:47.656Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db39 error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+[2026-12-12T02:17:47.672Z]  @firebase/firestore: Firestore (12.19.0): GrpcConnection RPC 'Write' stream 0x7013db3a error. Code: 7 Message: 7 PERMISSION_DENIED:
+evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L70, false for 'update' @ L34, false for 'update' @ L70
+✔ A server-added guild does not block normal profile edits (104.184583ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3238.118542
+✔  Script exited successfully (code 0)
+i  emulators: Shutting down emulators.
+i  firestore: Stopping Firestore Emulator
+i  hub: Stopping emulator hub
+i  logging: Stopping Logging Emulator

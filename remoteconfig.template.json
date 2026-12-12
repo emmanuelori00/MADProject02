@@ -1,0 +1,11 @@
+{
+  "parameters": {
+    "adaptive_challenges": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "Use the bounded activity goal instead of fixed difficulty.",
+      "valueType": "BOOLEAN"
+    }
+  }
+}

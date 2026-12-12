@@ -1,0 +1,32 @@
+00:00 +0: loading /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/step_tracker_test.dart
+00:00 +0: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/step_tracker_test.dart: First reading sets a baseline and duplicate readings add nothing
+00:00 +1: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/validation_test.dart: Email rejects missing parts and spaces
+00:00 +2: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/daily_challenge_test.dart: Uses the recent average without changing the input
+00:00 +3: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/daily_challenge_test.dart: Uses the recent average without changing the input
+00:00 +4: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/validation_test.dart: Registration needs six password characters
+00:00 +5: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/step_tracker_test.dart: New UTC day does not copy yesterday steps
+00:00 +6: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/step_tracker_test.dart: New UTC day does not copy yesterday steps
+00:00 +7: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/validation_test.dart: Character names have one to twenty characters
+00:00 +8: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/daily_challenge_test.dart: Backup needs fewer than three usable days and respects the cap
+00:00 +9: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/daily_challenge_test.dart: Bad readings and spikes cannot raise the goal
+00:00 +10: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/challenge_screen_test.dart: Preview explains backup and compares a changed goal
+00:00 +11: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/challenge_screen_test.dart: Preview explains backup and compares a changed goal
+00:00 +12: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/challenge_screen_test.dart: Preview explains backup and compares a changed goal
+00:00 +13: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/challenge_screen_test.dart: Preview explains backup and compares a changed goal
+00:00 +13: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/daily_challenge_test.dart: Fixed scenarios compare completion and game limits
+Low activity: suggested=728, fixed=3000, next=800, backup=false
+High activity: suggested=7700, fixed=3000, next=7200, backup=false
+Rising activity: suggested=1760, fixed=3000, next=2400, backup=false
+Falling activity: suggested=4500, fixed=3000, next=2800, backup=false
+Zero steps: suggested=0, fixed=3000, next=0, backup=false
+Missing days: suggested=1050, fixed=3000, next=1000, backup=false
+New account: suggested=1000, fixed=3000, next=800, backup=true
+Negative reading: suggested=1000, fixed=3000, next=1200, backup=false
+Large spike: suggested=1000, fixed=3000, next=1200, backup=false
+Low maximum: suggested=800, fixed=800, next=1000, backup=false
+Not enough usable days: suggested=1000, fixed=3000, next=900, backup=true
+Only the latest week: suggested=1000, fixed=3000, next=1000, backup=false
+Scenarios=12; completed=6; fixedCompleted=2; restDays=1; limitViolations=0; backups=2
+00:00 +14: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/challenge_screen_test.dart: Preview explains backup and compares a changed goal
+00:01 +15: /Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/test/challenge_screen_test.dart: Bad text and maximum show errors instead of a goal
+00:01 +16: All tests passed!

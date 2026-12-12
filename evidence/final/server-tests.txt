@@ -1,0 +1,71 @@
+i  emulators: Starting emulators: functions, firestore
+i  emulators: Detected demo project ID "demo-stepquest", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
+i  firestore: Firestore Emulator logging to firestore-debug.log
+✔  firestore: Firestore Emulator was started in standard edition.
+✔  firestore: Firestore Emulator UI websocket is running on 9150.
+i  functions: Watching "/Users/emmanuelori00/Documents/Academics/CSC 4360 Mobile App Dev/MADProjects/MADProject02/functions" for Cloud Functions...
+⚠  functions: package.json indicates an outdated version of firebase-functions. Please upgrade using npm install --save firebase-functions@latest in your functions directory.
+⚠  functions: Please note that there will be breaking changes when you upgrade.
+⚠  functions: Your requested "node" version "22" doesn't match your global version "24". Using node@24 from host.
+Serving at port 8907
+
+✔  functions: Loaded functions definitions from source: processAction, guildNotice.
+✔  functions[us-central1-processAction]: firestore function initialized.
+✔  functions[us-central1-guildNotice]: firestore function initialized.
+i  Running script: node --test test/server_flow.test.cjs
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 498.736125ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 73.015791ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 35.752708ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 46.563917ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 34.393958ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 39.59875ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 63.194209ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 34.695667ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 25.567125ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 43.307791ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 41.735334ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 41.297791ms
+i  functions: Beginning execution of "us-central1-guildNotice"
+i  functions: Finished "us-central1-guildNotice" in 734.479208ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 42.689458ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 42.57425ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 50.129ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 57.059166ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 107.624ms
+i  functions: Beginning execution of "us-central1-processAction"
+i  functions: Finished "us-central1-processAction" in 76.76775ms
+Verified: server transactions, concurrent quest claims, duplicates, invalid dates/numbers, insufficient steps, guild contributions and one-time rewards.
+✔ Server handles steps, duplicate sync, quest claim, battles and guild rewards (10633.2585ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 10897.09
+✔  Script exited successfully (code 0)
+i  emulators: Shutting down emulators.
+i  functions: Stopping Functions Emulator
+i  firestore: Stopping Firestore Emulator
+i  eventarc: Stopping Eventarc Emulator
+i  tasks: Stopping Cloud Tasks Emulator
+i  hub: Stopping emulator hub
+i  logging: Stopping Logging Emulator

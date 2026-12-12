@@ -1,0 +1,73 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function owner(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    function validCharacter(uid) {
+      let data = request.resource.data;
+      return data.keys().hasAll(['ownerId', 'name', 'avatar', 'level', 'experience', 'strength', 'inventory', 'createdAt', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'name', 'avatar', 'level', 'experience', 'strength', 'inventory', 'createdAt', 'updatedAt', 'guildId', 'photoPath'])
+        && data.ownerId == uid
+        && data.name is string && data.name.size() > 0 && data.name.size() <= 20
+        && data.name.matches('.*[^ ].*') && !data.name.matches('.*[\\n\\r\\t].*')
+        && data.avatar in ['Walker', 'Explorer', 'Runner']
+        && data.level is int && data.experience is int && data.strength is int
+        && data.inventory is list && data.createdAt is timestamp
+        && data.updatedAt == request.time;
+    }
+    match /users/{uid} {
+      allow read: if owner(uid);
+      allow create: if owner(uid)
+        && request.resource.data.keys().hasOnly(['role', 'createdAt'])
+        && request.resource.data.role == 'player'
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if false;
+    }
+    match /characters/{uid} {
+      allow read: if owner(uid);
+      allow create: if owner(uid) && validCharacter(uid)
+        && request.resource.data.level == 1 && request.resource.data.experience == 0
+        && request.resource.data.strength == 1 && request.resource.data.inventory.size() == 0
+        && !request.resource.data.keys().hasAny(['guildId', 'photoPath'])
+        && request.resource.data.createdAt == request.time;
+      allow update: if owner(uid) && validCharacter(uid)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name', 'avatar', 'updatedAt', 'photoPath'])
+        && (!request.resource.data.keys().hasAny(['photoPath']) || request.resource.data.photoPath == 'avatars/' + uid + '/profile.jpg');
+      allow delete: if false;
+    }
+    match /users/{uid}/days/{day} {
+      allow read: if owner(uid);
+      allow write: if false;
+    }
+    match /users/{uid}/actions/{action} {
+      allow read: if owner(uid);
+      allow create: if owner(uid)
+        && request.resource.data.keys().hasOnly(['type', 'payload', 'status', 'createdAt'])
+        && request.resource.data.status == 'pending'
+        && request.resource.data.type in ['steps','quest','claimQuest','battle','createGuild','joinGuild','claimGuild']
+        && request.resource.data.payload is map
+        && request.resource.data.payload.size() <= 4
+        && request.resource.data.createdAt == request.time;
+      allow update, delete: if false;
+    }
+    function guildMember(guild) {
+      return request.auth != null && exists(/databases/$(database)/documents/guilds/$(guild)/members/$(request.auth.uid));
+    }
+    match /guilds/{guild} {
+      allow read: if guildMember(guild);
+      allow write: if false;
+      match /members/{member} {
+        allow read: if guildMember(guild);
+        allow write: if false;
+      }
+      match /notices/{notice} {
+        allow read: if guildMember(guild);
+        allow write: if false;
+      }
+    }
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

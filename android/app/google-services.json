@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1099220220903",
+    "project_id": "madproject02-ori00",
+    "storage_bucket": "madproject02-ori00.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1099220220903:android:978cea4f89998f0f031b42",
+        "android_client_info": {
+          "package_name": "edu.gsu.emmanuel.stepquest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1099220220903-nq7a7n2kc2uahnt70dpp9trjtkkiarqm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "edu.gsu.emmanuel.stepquest",
+            "certificate_hash": "37d14e1e8f3cb4ce2adc65035afc82d993d49413"
+          }
+        },
+        {
+          "client_id": "1099220220903-uvsjofjvr5jpvcmktc1jg38ih637r77o.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBHnAd8kia1tcFVmroF968VD-2HV2K2Ekw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1099220220903-uvsjofjvr5jpvcmktc1jg38ih637r77o.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

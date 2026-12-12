@@ -1,0 +1,13 @@
+✔ UTC date rolls over independently of local timezone (6.387583ms)
+✔ Missing activity uses backup while measured zero allows rest (0.552208ms)
+✔ Challenge limits and anomaly guard prevent sudden increases (0.596125ms)
+✔ Encounter uses stored strength and a 500 step boundary (0.156ms)
+✔ Progression crosses 100 XP and inventory does not duplicate badges (1.272ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 86.025625
